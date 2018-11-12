@@ -10,3 +10,4 @@ First links:
 
 [Controla tu aire acondicionado con un sonoff basic por infrarrojos e integrarlo en Home Assistant](https://domoticaencasa.es/home-assistant-controla-aire-acondicionado-con-un-sonoff-basic/)
 
+[5 consejos para evitar robos con HomeAssistant](https://domoticaencasa.es/5-consejos-evitar-robo-home-assistant/)
