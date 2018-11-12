@@ -7,3 +7,6 @@ First links:
 [HomeAssistant resources](https://www.vcloudinfo.com/2018/04/some-of-my-favorite-home-assistant.html)
 
 [Curtains automation](https://khaz.me/automate-you-dumb-ir-device-with-a-broadlink-rm3-ir-blaster/)
+
+[Controla tu aire acondicionado con un sonoff basic por infrarrojos e integrarlo en Home Assistant](https://domoticaencasa.es/home-assistant-controla-aire-acondicionado-con-un-sonoff-basic/)
+
