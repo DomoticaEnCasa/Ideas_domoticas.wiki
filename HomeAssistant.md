@@ -1,0 +1,1 @@
+[Set up encryption using Let's Encrypt](https://www.home-assistant.io/blog/2015/12/13/setup-encryption-using-lets-encrypt/)
