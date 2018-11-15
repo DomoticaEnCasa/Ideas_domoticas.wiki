@@ -1,0 +1,1 @@
+[How to Run Your ESP8266 for Years on a Battery](https://openhomeautomation.net/esp8266-battery)
