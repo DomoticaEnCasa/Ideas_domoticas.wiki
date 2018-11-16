@@ -13,3 +13,5 @@ First links:
 [5 consejos para evitar robos con HomeAssistant](https://domoticaencasa.es/5-consejos-evitar-robo-home-assistant/)
 
 [Awesome Home Assistant](https://www.awesome-ha.com/)
+
+[Esphomelib - Framework for creating custom firmwares for your WiFi-enabled ESP microcontrollers](https://esphomelib.com/)
