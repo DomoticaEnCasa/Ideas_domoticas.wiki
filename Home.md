@@ -15,3 +15,5 @@ First links:
 [Awesome Home Assistant](https://www.awesome-ha.com/)
 
 [Esphomelib - Framework for creating custom firmwares for your WiFi-enabled ESP microcontrollers](https://esphomelib.com/)
+
+[Automatic led strip in kitchen](https://domoticaencasa.es/en-casa-del-herrero/)
