@@ -16,7 +16,8 @@ Second, we need to create a virtual switch to control the device where octoprint
 
 And after that, create the automation:
 
-`- id: '1591302540923'
+```
+- id: '1591302540923'
   alias: '[3D Printer] Shutdown after finish'
   description: ''
   trigger:
@@ -34,5 +35,5 @@ And after that, create the automation:
   - data: {}
     entity_id: switch.3dprint
     service: switch.turn_off
-`
+```
 In this case the octoprint is shutted down and after 30 seconds, the plug where printer and orangepi(for octoprint) are connected, is turned off.
