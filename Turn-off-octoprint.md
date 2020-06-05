@@ -5,14 +5,14 @@ https://www.home-assistant.io/integrations/octoprint/
 With host, API key and port is enough.
 
 Second, we need to create a virtual switch to control the device where octoprint is installed. In *switch* in configuration.yaml:
-`
+```
 - sensor:
     platform: command_line
     switches:
       octoprint:
         #command_on: "echo on"
         command_off: "ssh username@IP '/sbin/shutdown now'"
-`
+```
 
 And after that, create the automation:
 
